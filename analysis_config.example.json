@@ -1,0 +1,22 @@
+{
+  "company_label": "Your Company",
+  "employer_patterns": "YOUR_COMPANY_NAME|ANOTHER_ALIAS",
+  "job_keywords": "DATA\\s*SCIENTIST",
+  "senior_job_keywords": "(?:SENIOR|SR\\.?|LEAD)\\s*(?:DATA)?\\s*SCIENTIST",
+  "locations": [
+    {
+      "label": "Primary City, ST",
+      "state": "ST",
+      "city_pattern": "^PRIMARY CITY$"
+    },
+    {
+      "label": "Comparison City, ST2",
+      "state": "ST2",
+      "city_pattern": "COMPARISON"
+    }
+  ],
+  "state_labels": {
+    "ST": "State Name",
+    "ST2": "Second State"
+  }
+}
